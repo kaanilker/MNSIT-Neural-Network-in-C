@@ -1,6 +1,7 @@
-# MNIST Digit Classifier in C
+# MNIST-C
 
 **A feed-forward neural network written from scratch in pure C**
+Personal project · Educational
 
 A standalone neural network that classifies handwritten digits from the MNIST dataset. It uses only the C standard
 library and OpenMP. It has no machine learning library: data loading, forward propagation, backpropagation and
